@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Will You Be My Valentine?</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background: #fff0f5;
+      margin-top: 100px;
+    }
+    h1 {
+      font-size: 28px;
+    }
+    #yes {
+      background-color: #4CAF50;
+      color: white;
+      padding: 15px 30px;
+      font-size: 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    #no {
+      background-color: #f44336;
+      color: white;
+      padding: 15px 30px;
+      font-size: 20px;
+      border: none;
+      border-radius: 10px;
+      position: absolute;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Liston, will you be my Valentine? 💖</h1>
+
+  <button id="yes" onclick="alert('I am so blessed to have you in my life, you are so perfect for me, I will keep you forever ❤️')">Yes</button>
+  <button id="no" onmouseover="moveNo()">No</button>
+
+  <script>
+    function moveNo() {
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 100);
+      document.getElementById("no").style.left = x + "px";
+      document.getElementById("no").style.top = y + "px";
+    }
+  </script>
+
+</body>
+</html>
